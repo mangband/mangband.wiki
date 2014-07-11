@@ -8,7 +8,7 @@ make
 
 ## Linux/FreeBSD
 
-Depends on regular C build chain and `autotools`. If you have them, you're good.  Optional dependancies are `ncurses` for GCU client, `X11 headers` for X11 client and `SDL1.2` for SDL client. All of those *do* exist in your package repositories.
+Depends on regular C build chain and `autotools`. If you have them, you're good.  Optional dependencies are `ncurses` for GCU client, `X11 headers` for X11 client and `SDL1.2` for SDL client. All of those *do* exist in your package repositories.
 
 ## Windows
 
