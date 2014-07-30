@@ -6,6 +6,6 @@ Migrate old wiki here. Possibly by hand.
 
 ## Quick-links
 
-[Blocker Bugs](https://github.com/mangband/mangband/issues?milestone=7&page=1&state=open)
+[Blocker Bugs](https://github.com/mangband/mangband/milestones/Version%201.2.0%20alpha)
 
 [Easy Bugs](https://github.com/mangband/mangband/issues?labels=easy&state=open)
