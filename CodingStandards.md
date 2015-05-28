@@ -1,0 +1,112 @@
+In doubt? Check this page! Learned some standard? Add it here!
+
+## Olden Angband Rules
+
+* Don't use floating point calculations.
+* Don't break savefile compatibility (if not absolutely necessary).
+* No C++ code. That also means no '//' comments.
+* Put system dependent code between #ifdef xyz ... #endif /* xyz */ .
+* No "magic numbers". Use #defines. The #defines should be in defines.h rather than the source file, unless they're very local (such as dungeon generation parameters).
+* Spaces around the mathematical, comparison, and assignment operators ('+', '-', '*', '/', '=', '!=', '==', '>', ...).
+* Spaces between C-identifiers like 'if', 'while', 'for', and 'return' and the opening brackets ('if (foo)', 'while (bar)', ...).
+* No spaces between function names and brackets and between brackets and function arguments (function(1, 2) instead of function ( 1, 2 )).
+* If the precedence of operations is ambiguous then put brackets around them. Also try to insert parentheses whenever necessary for readability, eg. around (foo & RF3_SOME_DEFINE). There is usually no ambiguity and no macro resolution, but this is an aesthetic detail.
+* If a function takes no arguments then it should be declared with a void argument list. Example: int foo(void) instead of int foo().
+* Function declaration and definition should look the same.
+* Don't assume that functions declared without a return type return int. Specify the type explicitly. Example: int foo(void) instead of foo(void).
+* Indentation with tabs. But generally avoid getting lines over 80 characters. 
+
+## Code
+
+### Buffer overflows
+
+Never, ever, ever use `strcpy` and `strcat`. Always use `my_strcpy` and `my_strcat`, which are mangband equivalents to strlcpy and strlcat from BSD. Our ancestors provided them for a reason.
+
+### Line breaks
+
+All .c and .h files must use UNIX (LF) line-breaks.
+
+### Indentation
+
+```
+     /*
+      * Multi-line comments look like this.
+      * C++ // comments are not allowed
+      */
+\t   int scope(void)
+\t   {
+\t   \t   int variable; /* C89 declarations on top of the scope */
+\t   \t   char buf[80]; /* Declare arrays from constants */
+\n
+\t   \t   /* Put curly braces on an extra line with the same indentation level as the previous line */
+\t   \t   if (something == 0)
+\t   \t   {
+\t   \t   \t   do_something(buf)
+\t   \t   }
+\n
+\t   \t   /* Put empty lines between logical blocks of code */
+\t   \t   do_something_else(variable);
+\t   \t   return 0;
+\t   }
+```
+
+## Coordinates
+
+Whenever you need a 2-dimensional structure, or to pass X and Y coordinates to a function, always use row/Y first, then column/X.
+
+Whenever you need to display those to player, the reverse applies. All human-readable output should be in a "X,Y" format.
+
+## Gameplay messages
+
+### voice of DM
+
+in great Moria tradition, most of the original game-play related error messages are coming from first person. We should enforce this. Good example of using DM voice:
+
+    I see no down staircase here.
+
+### personal
+
+    You see nothing there to close.
+
+### in-personal
+
+    You seem unable to go down. Try going up.
+    There is nothing on the floor.
+
+So all in all, we lack standards here :)
+
+## File names
+
+All .c/.h files despite directory of residence must have unique names.
+Duplicate files shall append prefix to every copy but first, prioritizing by common, server, client order.
+The prefixes are "c-" for client, "m" for server and no prefix for common. 
+
+Sample table:
+
+original file |	common/	| server/  | client/ 
+--------------|---------|----------|----------
+birth.c	      | birth.c |          |
+birth.c       |         | birth.c  |
+birth.c       |         |          | birth.c 
+birth.c       | birth.c | mbirth.c |
+birth.c       |         | birth.c  | c-birth.c
+birth.c       | birth.c |          | c-birth.c
+birth.c       | birth.c | mbirth.c | c-birth.c
+
+## Common datatypes
+
+char ch PACKET TYPE, dir, item 
+We depend on char being signed
+
+byte unsigned char 
+
+## Network
+
+type | bits | sign | fmt
+-----|------|------|-----
+char | 8    | ???  | %c
+byte | 8    | no   | %b
+s16b | 16   | yes  | %d
+u16b | 16   | no   | %ud
+s32b | 32   | yes  | %l
+u32b | 32   | no   | %ul 
