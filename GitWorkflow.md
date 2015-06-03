@@ -1,0 +1,29 @@
+# Referencing Issues from Commit Messages
+
+On GitHub, this can be done by just mentioning the issue in the commit message. I.e. "#1", no need to preface it with "addresses", "references", "see" or any other of the trac words; doing so is still a good practice, though.
+
+Closing tickets is performed similarly to trac, just say "fixes #1" (or "closes" or "fix" or "close", for a full list, see [1]) in your commit.
+
+[1]: https://help.github.com/articles/closing-issues-via-commit-messages/
+
+All commits **MUST** reference a ticket. We can't enforce this (even with git-hooks), and with forks, it becomes even trickier to do so. Still, this approach has many book-keeping benefits, and we would really really really appreciate it, if you would follow this rule.
+
+Even if you're applying a one-liner directly to master (see below), you'd ideally first create a ticket, explaining it, and only then commit, closing it from the commit message.
+
+# Branch layout
+
+TODO: write something here...
+
+# Branching and Merging
+
+For smallish fixes, changes could be applied to `master` branch directly.
+
+For larger fixes and enhancements, please create a separate branch.
+
+If you're branching from `master`, `master-bug3454` or `master-theme` are acceptable names.
+
+Ideally, someone else would merge it, to give it a code review.
+
+# Working with Pull Requests
+
+Even though commits from within the Pull Requests likely won't have relevant ticket numbers, **your** merging commits absolutely should.
