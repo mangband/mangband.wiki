@@ -2,11 +2,32 @@
 
 ## Download MinGW and MSYS.
 
-http://sourceforge.net/projects/mingw/files/latest/download?source=files
+https://sourceforge.net/projects/mingw/files/Installer/mingw-get-setup.exe/download?source=files
 
-When the installer prompts you to select components, remember to check the box for "MinGW Developer ToolKit" (_which should automatically include MSYS_).
+When the installer prompts you to select components, you should at the very least select the following:
+
+<img src="http://mangband.org/images/docs/mingw-get.png" style="float: left" />
+<img src="http://mangband.org/images/docs/mingw-get2.png" style="float: left" />
+
+Under **Basic Setup** pick `mingw-deverloper-toolkit`, `mingw32-base`, `msys-base`.
+
+Under **All Packages** pick `msys-wget`.
 
 Note: The installer is a "live" installer, and requires connection to the internet.
+
+After you have installed everything, create or edit `C:/MinGW/msys/1.0/etc/fstab`, which should
+contain something like this:
+
+```
+c:/mingw /mingw
+```
+
+(Assuming you have chosen C:/MinGW as your installation directory.)
+
+You can consult the `msys/1.0/etc/fstab.example` file, and [this guide](http://www.mingw.org/wiki/getting_started) for more info.
+
+Lastly, you may want to add a shortcut to `C:/MinGW/msys/1.0/msys.bat` to your Desktop. This
+is how you startup your MSYS/MinGW environment.
 
 ## Download SDL and SDL-script.
 
