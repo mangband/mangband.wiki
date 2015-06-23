@@ -16,9 +16,9 @@ We support [[MinGW]] out of the box. You can also try your luck with [[VisualStu
 
 ## OSX
 
-Our build chain (autotools) is capable of completely compiling mangband and even packaging it as an App Bundle. However, getting needed tools on OSX is a PITA. You do need to install XCode and also XCode command-line tools. There is a Carbon client, but it is known to be broken. So you would probably try the X11 or the SDL1.2 client. For X11, headers should be present after installing XCode, for SDL, you'll need to also get that. Homebrew & MacPorts seem to have it. Regular `curl`, `tar xzvf`, `./configure` step are known to work too. SDL1.2 has no dependencies.
+Our build chain (autotools) is capable of completely compiling mangband and even packaging it as an App Bundle. However, getting needed tools on OSX is a PITA. See [[OSX]] for hints on how to do that. 
 
-*SORRY FOR NOT PROVIDING STEP-BY-STEP INSTRUCTIONS. WE LACK MAC DEVELOPERS.*
+Alternatively, you can try to build with [[XCode]].
 
 ## Supported client frontends
 
