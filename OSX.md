@@ -1,0 +1,56 @@
+## Intro
+
+The general idea for OSX cli-based build is to make your system more GNU'ish, by installing all the needed tools.
+
+Sadly, the availability and packaging of those tools differ from one OSX version to another and from one XCode version to another. Therefore it's very hard to provide a catch-all step-by-step guide, however it's possible to offer some guidelines.
+
+NOTE: It is also possible to go the community route and install all the needed software by traditional UNIX channels. I haven't tried it and am sticking with more popular, Apple-blessed approach. However, this is something you might try to do.
+
+NOTE: I've also heard OSX 10.9 Maveriks contains some magic, which makes typing "gcc -v" download and install gcc automatically. I don't know if there's any truth to those rumors, but it's something worth trying.
+
+## Install XCode
+
+Whatever happens, you **do** need XCode. Apple tends to package some command-line tools, along with some headers directly with it, so getting the full IDE is a must. Don't worry it won't be necessary to startup XCode even once, just to install it.
+
+## Check what you have
+
+### autotools
+
+Those were part of XCode distribution sometime ago, but not anymore. See if you have them by running:
+
+```
+autoconf -v
+automake -v
+```
+
+If you don't have them, you can install them using this handy script: https://gist.github.com/jellybeansoup/4192307
+
+### buildtools (gcc, ld, make)
+
+```
+gcc -v
+ld -v
+make -v
+```
+
+If you don't have them, install the "Command line tools for XCode" package found on http://developer.apple.com or in XCode Preferences menu.
+
+For 10.8, this package should work: http://devimages.apple.com/downloads/xcode/command_line_tools_for_xcode_10_8_late_july_2012.dmg
+
+See also this question: http://stackoverflow.com/questions/9353444/how-to-use-install-gcc-on-mac-os-x-10-8-xcode-4-4
+
+## Libraries
+
+### SDL
+
+For SDL client, you need to install SDL library:
+
+```
+cd build
+curl -O https://www.libsdl.org/release/SDL-1.2.15.tar.gz
+tar xzf SDL-1.2.15.tar.gz
+cd SDL-1.2.15
+./configure --disable-video-x11
+make
+sudo make install
+```
