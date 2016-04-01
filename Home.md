@@ -18,17 +18,17 @@ Drop by #mangband-dev on irc.freenode.org, send an email to team at mangband dot
 
 ## Integrations
 
-<a href="https://travis-ci.org/mangband/mangband">
+<a href="https://travis-ci.org/mangband/mangband" title="Travis-CI Build Status">
   <img alt="Travis-CI Build Status"
        src="https://travis-ci.org/mangband/mangband.png"/>
 </a>
 
-<a href="https://ci.appveyor.com/project/flambard-took/mangband">
+<a href="https://ci.appveyor.com/project/flambard-took/mangband" title="Appveyour Build Status">
   <img alt="Appveyour Build Status"
        src="https://ci.appveyor.com/api/projects/status/7dthk4h5319vq12c?svg=true" />
 </a>
 
-<a href="https://scan.coverity.com/projects/mangband-mangband">
-  <img alt="Coverity Scan Build Status" valign="middle"
+<a href="https://scan.coverity.com/projects/mangband-mangband"  title="Coverity Scan Build Status">
+  <img alt="Coverity Scan Build Status"
        src="https://scan.coverity.com/projects/8408/badge.svg"/>
 </a>
