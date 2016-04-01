@@ -22,6 +22,24 @@ In doubt? Check this page! Learned some standard? Add it here!
 
 Never, ever, ever use `strcpy` and `strcat`. Always use `my_strcpy` and `my_strcat`, which are mangband equivalents to strlcpy and strlcat from BSD. Our ancestors provided them for a reason.
 
+### Switches
+
+It's fine to use switches and it's fine to omit breaks, but all such cases must be explicitly marked via a comment.
+
+```c
+switch (value) {
+case 0:
+case 1:
+    a = 1;
+/* fallthrough */
+case 2:
+    b = 2;
+break;
+}
+```
+
+Indentation-wise, put that comment on the same line you would've wrote "break".
+
 ### Line breaks
 
 All .c and .h files must use UNIX (LF) line-breaks.
