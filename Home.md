@@ -14,6 +14,8 @@ Drop by #mangband-dev on irc.freenode.org, send an email to team at mangband dot
 
 [Easy Bugs](https://github.com/mangband/mangband/issues?labels=easy&state=open)
 
+[Wiki Changelog](https://github.com/mangband/mangband/wiki/_history)
+
 ## Integrations
 
 <a href="https://travis-ci.org/mangband/mangband">
