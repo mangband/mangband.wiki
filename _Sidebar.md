@@ -1,7 +1,7 @@
 ###### Hacking
 
 - [[DevelopmentEnvironment]]
-- [[MinGW]]
+- [[MinGW]] [[MSYS2]]
 - [[VisualStudio]]
 - [[OSX]]
 - [[XCode]]
