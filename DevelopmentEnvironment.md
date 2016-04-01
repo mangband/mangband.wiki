@@ -12,7 +12,7 @@ Depends on regular C build chain and `autotools`. If you have them, you're good.
 
 ## Windows
 
-We support [[MinGW]] out of the box. You can also try your luck with [[VisualStudio]].
+We support [[MSYS2]] out of the box. If you're a masochist, try [[MinGW]], but this method is deprecated. You can also try your luck with [[VisualStudio]].
 
 ## OSX
 
