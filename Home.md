@@ -13,3 +13,15 @@ Drop by #mangband-dev on irc.freenode.org, send an email to team at mangband dot
 [Blocker Bugs](https://github.com/mangband/mangband/milestones/Version%201.2.0%20alpha)
 
 [Easy Bugs](https://github.com/mangband/mangband/issues?labels=easy&state=open)
+
+## Integrations
+
+<a href="https://travis-ci.org/mangband/mangband">
+  <img alt="Travis-CI Build Status"
+       src="https://travis-ci.org/mangband/mangband.png"/>
+</a>
+
+<a href="https://scan.coverity.com/projects/mangband-mangband">
+  <img alt="Coverity Scan Build Status"
+       src="https://scan.coverity.com/projects/8408/badge.svg"/>
+</a>
