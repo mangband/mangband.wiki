@@ -28,7 +28,7 @@ Drop by #mangband-dev on irc.freenode.org, send an email to team at mangband dot
        src="https://ci.appveyor.com/api/projects/status/7dthk4h5319vq12c?svg=true" />
 </a>
 
-<a href="https://scan.coverity.com/projects/mangband-mangband"  title="Coverity Scan Build Status">
-  <img alt="Coverity Scan Build Status"
+<a href="https://scan.coverity.com/projects/mangband-mangband"  title="Coverity Scan Analysis Status">
+  <img alt="Coverity Scan Analysis Status"
        src="https://scan.coverity.com/projects/8408/badge.svg"/>
 </a>
