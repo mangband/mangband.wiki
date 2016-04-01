@@ -12,7 +12,9 @@ Even if you're applying a one-liner directly to master (see below), you'd ideall
 
 # Branch layout
 
-TODO: write something here...
+`master` is for latest hodgepodge mess of everything (similary to `trunk` we had in svn).
+
+`version-1_1_X` is for latest stable version. As soon as we tag/release this version, no further commits are allowed on this branch, and we fork a new one, changing it's version accordingly. Version bumping (in the sources) should happen closer to the release, not early on.
 
 # Branching and Merging
 
