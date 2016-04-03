@@ -29,4 +29,4 @@ Alternatively, you can try to build with [[XCode]].
 | Linux   |        |    X    |  X  |   X    |        |
 | FreeBSD |        |    X    |  X  |   X    |        |
 
-`./configure --help` lists available options. Then, you can enable/disable specific clients, with, say `./configure --disable-sdl --enable-x11`.
+`./configure --help` lists available options. Then, you can enable/disable specific clients, with, say `./configure --without-sdl --with-x11`.
