@@ -1,5 +1,7 @@
 # MinGW/MSYS guide.
 
+**This method is no longer supported. Please use [[MSYS2]] instead.**
+
 ## Download MinGW and MSYS.
 
 https://sourceforge.net/projects/mingw/files/Installer/mingw-get-setup.exe/download?source=files
