@@ -19,12 +19,6 @@ Note: looks like HTTPS origins do not work properly, so you'll probably have to 
 
 If you're using different git client, or are building from a source release, you can skip this step.
 
-## wget
-
-(this is stupid, we should allow curl! TODO!)
-
-`pacman -S wget`
-
 ## Autotools
 
 Autotools are used to generate the initial `./configure` script. If you're compiling from a source release, you can omit this step, as the file is already included.
@@ -78,11 +72,11 @@ pacman -S mingw-w64-x86_64-SDL_ttf # for ttf fonts support, optional
 
 ### i686
 
-`pacman -S automake autoconf wget make make mingw-w64-i686-gcc make mingw-w64-i686-gdb mingw-w64-i686-SDL mingw-w64-i686-SDL_ttf`
+`pacman -S automake autoconf make mingw-w64-i686-gcc mingw-w64-i686-gdb mingw-w64-i686-SDL mingw-w64-i686-SDL_ttf`
 
 ### x86_64
 
-`pacman -S automake autoconf wget make mingw-w64-x86_64-gcc mingw-w64-x86_64-gdb mingw-w64-x86_64-SDL mingw-w64-x86_64-SDL_ttf`
+`pacman -S automake autoconf make mingw-w64-x86_64-gcc mingw-w64-x86_64-gdb mingw-w64-x86_64-SDL mingw-w64-x86_64-SDL_ttf`
 
 ## Build
 
