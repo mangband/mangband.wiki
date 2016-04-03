@@ -10,13 +10,13 @@ Please don't run `mangband` as `root`. We recommend creating a separate user/gro
 
 There is no forking or log-redirecting code in mangband server.
 
-To detach the process from your shell, use the `&` operator,
+To detach the process from your shell, use the `&` operator:
 
 ```
 mangband &
 ```
 
-To redirect log output, use stream redirects:
+To write a log file, use stream redirects:
 
 ```
 mangband > /path/to/logfile.log 2>&1 &
