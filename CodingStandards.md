@@ -18,6 +18,22 @@ In doubt? Check this page! Learned some standard? Add it here!
 
 ## Code
 
+### String functions
+
+Our codebase (dating back to 1980s') is a tangled mess of supporting many broken, non-standard, POSIX vs ANSI, etc, compilers and environments. Because of that you can see evil things like `#define strcasecmp stricmp` AND `#define stricmp strcasecmp` and similar.
+
+Don't guess! Just use those functions:
+
+Operation                | Don't use                | Use
+-------------------------|--------------------------|-------------
+allocate new and copy    | strdup, _strdup          | string_make
+case-sensitive compare   | strcmp                   | my_strcmp
+case-insensitive compare | stricmp, strcasecmp      | my_stricmp
+copy src into dst        | strcpy, strncpy, strlcpy | my_strcpy
+concat src into dst      | strcat, strncat, strlcat | my_strcat
+free string              | free                     | string_free
+
+
 ### Buffer overflows
 
 Never, ever, ever use `strcpy` and `strcat`. Always use `my_strcpy` and `my_strcat`, which are mangband equivalents to strlcpy and strlcat from BSD. Our ancestors provided them for a reason.
