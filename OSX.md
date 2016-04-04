@@ -21,9 +21,10 @@ Those were part of XCode distribution sometime ago, but not anymore. See if you 
 ```
 autoconf -v
 automake -v
+libtool -v
 ```
 
-If you don't have them, you can install them using this handy script: https://gist.github.com/jellybeansoup/4192307
+If you don't have them, you can install them using this handy script: https://gist.github.com/flambard-took/dd871f9248a665a3f677ff73986bc057
 
 ### buildtools (gcc, ld, make)
 
