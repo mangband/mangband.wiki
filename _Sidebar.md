@@ -11,6 +11,7 @@
 
 ###### Project Team
 - [[GitWorkflow]]
+- [[IssueTracker]]
 - [[CodingStandards]]
 
 ###### Release Cycle
