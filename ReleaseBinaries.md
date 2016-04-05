@@ -46,3 +46,11 @@ Our CFBundleIdentifier is `org.mangband.mangclient` (lowercase). Don't forget to
 To build linux binaries, an oldest possible distro should be found. Or just make sure to use old libc in your build chain.
 
 We *do not* ship stand-alone binaries, only complete packages.
+
+Please **do not** submit those packages to the repositories, there are unresolved issues that has to be addressed.
+
+### Debian
+
+Debian packaging is not easy. See [this guide](https://www.debian.org/doc/manuals/maint-guide/) for all the details.
+
+You'll have to generate 3 packages for each GCU, X11, SDL variation. Test your packages with `dpkg -i mangband...` and make sure each client is running correct display module.
