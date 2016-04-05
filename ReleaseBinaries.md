@@ -19,5 +19,7 @@ and in Angband.rc:
     LTEXT           "MAngband 1.1.3",IDC_STATIC,38,15,76,8
 ```
 
+Make sure Mangclient.INI is clean (doesn't include your local changes)! `git checkout -p mangclient.ini`
+
  [nsis]: http://nsis.sourceforge.net
  [sdl]: http://libsdl.org/download-1.2.php
