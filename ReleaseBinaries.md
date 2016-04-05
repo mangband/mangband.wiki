@@ -13,5 +13,11 @@ Don't forget to bump the versions.
 !define VER "113"
 ```
 
+and in Angband.rc:
+
+```
+    LTEXT           "MAngband 1.1.3",IDC_STATIC,38,15,76,8
+```
+
  [nsis]: http://nsis.sourceforge.net
  [sdl]: http://libsdl.org/download-1.2.php
