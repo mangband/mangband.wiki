@@ -27,11 +27,25 @@ Don't guess! Just use those functions:
 Operation                | Don't use                | Use
 -------------------------|--------------------------|-------------
 allocate new and copy    | strdup, _strdup          | string_make
-case-sensitive compare   | strcmp                   | my_strcmp
+case-sensitive compare   | !strcmp, _strcmp         | streq
 case-insensitive compare | stricmp, strcasecmp      | my_stricmp
 copy src into dst        | strcpy, strncpy, strlcpy | my_strcpy
 concat src into dst      | strcat, strncat, strlcat | my_strcat
 free string              | free                     | string_free
+
+### Buffer sizes
+
+We display up to 80 characters on generic terminal. That means: indexes 0-79 may contain data and index 80 is used for string terminator. Meaning the buffers have to declared with size 81 (!). When passing length argument to string functions, pass the *buffer size* length, not maximum string length.
+
+For your convenience, 2 global constants are defined: `MAX_CHARS (80+1)` and `MAX_COLS 80`. Therefore,
+
+```c
+char buf[MAX_CHARS];
+my_strcpy(buf, foo, MAX_CHARS);
+buf[MAX_COLS] = '\0'; /* When cutting */
+buf[79] = '\0'; /* WRONG!!! */
+buf[78] = '\0'; /* WRONG!!! */
+```
 
 
 ### Buffer overflows
@@ -62,7 +76,7 @@ All .c and .h files must use UNIX (LF) line-breaks.
 
 ### Indentation
 
-```
+```c
      /*
       * Multi-line comments look like this.
       * C++ // comments are not allowed
