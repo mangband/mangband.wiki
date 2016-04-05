@@ -2,9 +2,9 @@
 
 You have to compile both Win32 and SDL clients. You're allowed to use different compilers to do so.
 
-Get and install [NSIS](nsis). Not sure if upcoming `v3` is backwards-compatible, so stick to `v2.X` version for now.
+Get and install [NSIS]. Not sure if upcoming `v3` is backwards-compatible, so stick to `v2.X` version for now.
 
-You need to put `SDL.dll` into the top dir, get Runtime Library [here](sdl).
+You need to put `SDL.dll` into the top dir, get Runtime Library [here][sdl].
 
 Don't forget to bump the versions.
 
@@ -21,5 +21,28 @@ and in Angband.rc:
 
 Make sure Mangclient.INI is clean (doesn't include your local changes)! `git checkout -p mangclient.ini`
 
- [nsis]: http://nsis.sourceforge.net
+ [NSIS]: http://nsis.sourceforge.net
  [sdl]: http://libsdl.org/download-1.2.php
+
+## OSX
+
+Our current OSX situation is very sad. It's up to you to select which version you should ship, depending on which builds/works the best. Your choices are Carbon, SDL, X11.
+
+Client should be packaged as App Bundle (.app) and then onto the .dmg. Server just lives as a directory on the .dmg.
+
+Generating icon: use GIMP or imagemagik to convert `Angband.ico` into `icon_32x32.png`, then use that to build the iconset.
+
+Our CFBundleIdentifier is `org.mangband.mangclient` (lowercase). Don't forget to bump the version in Info.plist:
+
+```
+  <key>CFBundleGetInfoString</key>
+  <string>MAngclient 1.1.3</string>
+  <key>CFBundleShortVersionString</key>
+  <string>1.1.3</string>
+```
+
+## Linux
+
+To build linux binaries, an oldest possible distro should be found. Or just make sure to use old libc in your build chain.
+
+We *do not* ship stand-alone binaries, only complete packages.
