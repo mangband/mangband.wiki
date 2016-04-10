@@ -29,6 +29,9 @@ Operation                | Don't use                | Use
 allocate new and copy    | strdup, _strdup          | string_make
 case-sensitive compare   | !strcmp, _strcmp         | streq
 case-insensitive compare | stricmp, strcasecmp      | my_stricmp
+case-insensitive cmp,len | strnicmp, strncasecmp    | my_strnicmp
+starts with              |                          | prefix
+ends with                |                          | suffix
 copy src into dst        | strcpy, strncpy, strlcpy | my_strcpy
 concat src into dst      | strcat, strncat, strlcat | my_strcat
 free string              | free                     | string_free
