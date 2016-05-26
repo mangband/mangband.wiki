@@ -54,3 +54,15 @@ Please **do not** submit those packages to the repositories, there are unresolve
 Debian packaging is not easy. See [this guide](https://www.debian.org/doc/manuals/maint-guide/) for all the details.
 
 You'll have to generate 3 packages for each GCU, X11, SDL variation. Test your packages with `dpkg -i mangband...` and make sure each client is running correct display module.
+
+### RedHat
+
+RPM packaging is supposed to be easy, but there are many caveats.  See [this](http://www.tldp.org/HOWTO/RPM-HOWTO/build.html) and [this](https://fedoraproject.org/wiki/How_to_create_an_RPM_package) guide for all the info you might need.
+
+Don't forget that you need build tools, at least on bare Fedora install:
+
+    yum install make gcc automake autoconf
+
+On Fedora23 it's `dnf install @development-tools` (much better!)
+
+The deps are `libX11-devel SDL-devel ncurses-devel`. Also, generate the `~/.rpmmacros` file as our script suggests (and edit it). Then, just run our script and that should be it. If that doesn't work for you, well, good luck! Hopefully you can figure it out and if not, refer to the above guides.
