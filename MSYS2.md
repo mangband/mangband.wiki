@@ -14,9 +14,6 @@ If you'd like to use git from bash, you can!
 
 `pacman -S git`
 
-Note: looks like HTTPS origins do not work properly, so you'll probably have to use SSH keys as described
-[here](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/).
-
 If you're using different git client, or are building from a source release, you can skip this step.
 
 ## Autotools
