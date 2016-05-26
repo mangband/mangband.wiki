@@ -6,6 +6,4 @@ If you're preparing a release build, take care: /MD switch stands for dynamic li
 
 ## SDL
 
-To build SDL client, you would ideally create new project configurations "Debug-SDL" and "Release-SDL". You also have to add Preprocessor Definition `USE_SDL`, by going into 'Project->Properties->C/C++->Preprocessor'. Note: those are separated by `;` symbol. For including and linking actual SDL, please see [this guide](sdlvc).
-
- [sdlvc]: https://www.libsdl.org/tmp/SDL/VisualC.html
+To build SDL client, you would ideally create new project configurations "Debug-SDL" and "Release-SDL". You also have to add Preprocessor Definition `USE_SDL`, by going into 'Project->Properties->C/C++->Preprocessor'. Note: those are separated by `;` symbol. For including and linking actual SDL, please see [this guide](https://www.libsdl.org/tmp/SDL/VisualC.html).
