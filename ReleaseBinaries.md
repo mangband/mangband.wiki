@@ -57,7 +57,7 @@ You'll have to generate 3 packages for each GCU, X11, SDL variation. Test your p
 
 ### RedHat
 
-RPM packaging is supposed to be easy, but there are many caveats.  See [this](http://www.tldp.org/HOWTO/RPM-HOWTO/build.html) and [this](https://fedoraproject.org/wiki/How_to_create_an_RPM_package) guide for all the info you might need.
+RPM packaging is supposed to be easy, but there are many caveats.  See [here](http://www.rpm.org/wiki/Docs#PackagerDocumentation) and [here](https://fedoraproject.org/wiki/How_to_create_an_RPM_package) for all the info you might need.
 
 Don't forget that you need build tools, at least on bare Fedora install:
 
@@ -65,4 +65,4 @@ Don't forget that you need build tools, at least on bare Fedora install:
 
 On Fedora23 it's `dnf install @development-tools` (much better!)
 
-The deps are `libX11-devel SDL-devel ncurses-devel`. Also, generate the `~/.rpmmacros` file as our script suggests (and edit it). Then, just run our script and that should be it. If that doesn't work for you, well, good luck! Hopefully you can figure it out and if not, refer to the above guides.
+The deps are `libX11-devel SDL-devel ncurses-devel`. Also, generate the `~/.rpmmacros` file as our script suggests (and edit it). In theory, our script creates "subpackages" for each GCU, X11, SDL variation, **but it doesn't work** like that. You'll have to edit the `.spec` file and tinker with the `./configure` flags for each variation. Hopefully, this will be improved one day.
