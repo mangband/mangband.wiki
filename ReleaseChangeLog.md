@@ -2,6 +2,29 @@
 
 This document outlines changes between versions.  Even this list is abbreviated, the ''full'' list of all changes is available __where???__.  Changes listed here are those that are visible to players or server admins, and we tend not to include things such as code tidying or internal protocol changes, etc.
 
+### MAngband Version 1.1.3 (27th May 2016)
+
+_Bug fix release_
+
+- Multiple improvements on FreeBSD port. (#1020)
+- No-ghost option changable after leaving level 1. (#1008)
+- Panic save handler simplification. (#763)
+- Shops sell zero items if asked to. (#974)
+- Incorrect packet_scanf use in Recieve_objflags. (#855)
+- Players are repositioned incorrectly. (#527)
+- Port object_copy macro from V, fix Monster Inventories. (#353)
+- Gold disappearing from player shops. (#914)
+- Make sure players can't buy zero or less items from stores. (#974)
+- Incorrect buying price in player shop transactions. (#992)
+- User-sent "direction" can get out of ddx/ddy bounds. (#998)
+- Minor cleanup of SDL client. (#747)
+- Wilderness suburbs broken upon server restart. (#1011)
+- Incorrect disconnect during login. (#746)
+- Bot restart during IRC flood causes server crash. (#850)
+- Fix password display bug. (#1003)
+- Prevent glyphs from being created in houses. (#999)
+- Fix broken pipe bad shutdown in curses client. (#1000)
+
 ### MAngband Version 1.1.2 (27th Apr 2009)
 
 _Bug fix release_
