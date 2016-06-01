@@ -8,6 +8,8 @@
 
 ###### Dungeon Master Guide
 - [[RunningServer]]
+- [[AdminConsole]]
+- [[DM_Menu]]
 
 ###### Project Team
 - [[GitWorkflow]]
