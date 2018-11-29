@@ -6,7 +6,7 @@ Migrate old wiki here. Possibly by hand.
 
 ## Contact
 
-Drop by #mangband-dev on irc.freenode.org, send an email to team at mangband dot org, or pursue us on github via issues, forks and pull requests.
+Join us on [Discord](https://discord.gg/U5B65Rh)
 
 ## Quick-links
 
