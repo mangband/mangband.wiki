@@ -1,6 +1,23 @@
 ## The MAngband Change Log
 
-This document outlines changes between versions.  Even this list is abbreviated, the ''full'' list of all changes is available __where???__.  Changes listed here are those that are visible to players or server admins, and we tend not to include things such as code tidying or internal protocol changes, etc.
+This document outlines changes between versions.  Changes listed here are those that are visible to players or server admins, and we tend not to include things such as code tidying or internal protocol changes, etc.
+
+### MAngband Version 1.1.4 (29th Nov 2018)
+
+- New Windows client installer
+  - Doesn't require administrator access to install
+  - Works on all Windows versions
+  - Fixing problems with writing to files on some versions of Windows
+- Potions of Healing now available in the temple.
+- Fix for flashing password on screen when logging in.
+- Fixes the occasional server crash when dropping gold.
+- Fixes monsters unable to move breathing/casting too quickly.
+- Fixes cursed amulets of infra-vision actually being amulet of infinite infra-vision.
+- Don't let the character pick stuff up when paralysed. 
+- Fix for scrolls of curse weapon seriously breaking artifacts.
+- Default server save time is now every 10 minutes.
+- Fixes some buffer overflow problems on the server.
+- Fixes some other network issues related to login.
 
 ### MAngband Version 1.1.3 (27th May 2016)
 
