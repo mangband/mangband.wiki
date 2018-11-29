@@ -1,9 +1,5 @@
 Welcome to the mangband wiki!
 
-## TODOs
-
-Migrate old wiki here. Possibly by hand.
-
 ## Contact
 
 Join us on [Discord](https://discord.gg/U5B65Rh)
