@@ -2,6 +2,18 @@
 
 This document outlines changes between versions.  Changes listed here are those that are visible to players or server admins, and we tend not to include things such as code tidying or internal protocol changes, etc.
 
+### MAngband Version 1.4.0 (1st Dec 2018)
+
+* If you sell an artifact to the shop, you will never find it again.
+* Wands and staves now stack and combine charges.
+* Rods stack, even when charging.
+* All characters start with a Word of Recall scroll.
+* Hallucination and blindess duration reduced by 90%.
+* Characters don't drop artifacts when they suicide.
+* Character death annoucements include the level, race and class.
+* Characters who are afraid don't try to auto-retaliate.
+
+
 ### MAngband Version 1.1.4 (29th Nov 2018)
 
 - New Windows client installer
