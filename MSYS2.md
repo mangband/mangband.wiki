@@ -6,7 +6,7 @@ Download the installer for your platform and follow those simple instructions: h
 
 Make sure to update it (final steps in the above manual). Our guide goes on from there.
 
-NOTE: Scroll down for a one-line command that'll pull everything!
+NOTE: [Scroll down](#tldr) for a one-line command that'll pull everything!
 
 NOTE: If you're using Windows XP, you need [this](http://repo.msys2.org/distrib/i686/msys2-i686-20160205.exe) version of MSYS2, and you MUST NOT upgrade it via `pacman -Syu` and `pacman -Su`!
 
