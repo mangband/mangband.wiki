@@ -6,4 +6,9 @@ If you're preparing a release build, take care: /MD switch stands for dynamic li
 
 ## SDL
 
-To build SDL client, you would ideally create new project configurations "Debug-SDL" and "Release-SDL". You also have to add Preprocessor Definition `USE_SDL`, by going into 'Project->Properties->C/C++->Preprocessor'. Note: those are separated by `;` symbol. For including and linking actual SDL, please see [this guide](https://www.libsdl.org/tmp/SDL/VisualC.html).
+First, you have to download and extract [VC-devel version of SDL1.2](https://www.libsdl.org/release/SDL-devel-1.2.15-VC.zip). In there, you'll see `include` folder. Create an `SDL` subfolder there, and move all the `.h` files to it. (So that you have `include\SDL\SDL.h` and similar).
+
+Now, edit Project Configurations "Debug-SDL" and "Release-SDL": replace `C:\SDL-1.2.15` with the path you have extracted SDL into. ('Project->Properties->C/C++->Additional Include Directories' and 'Project->Properties->Linker->Additional Library Directories').
+
+That should do it! If you're having problems, or trying to re-create this process, keep in mind:
+`/MD /U"USE_WIN" /D"USE_SDL" SDL.lib SDLmain.lib`.
