@@ -14,6 +14,10 @@ Join us on [Discord](https://discord.gg/U5B65Rh)
 
 [Wiki Changelog](https://github.com/mangband/mangband/wiki/_history)
 
+[Auotmatic Windows Builds](https://mangband.github.io/mangband-builds-win)
+
+[Auotmatic OSX Builds](https://mangband.github.io/mangband-builds-osx)
+
 ## Integrations
 
 <a href="https://travis-ci.org/mangband/mangband" title="Travis-CI Build Status">
