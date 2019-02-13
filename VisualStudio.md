@@ -2,7 +2,7 @@ There are ready-to-use project and solution files in the build/vs2008 directory.
 
 You might also experience an "unresolved external symbol winmain@16" error when compiling mangclient. <s>In that case, try changing the project from 'Application' to 'Console Application' in 'Project->Properties'. In some versions of VS, this is called 'Project->Properties->Linker->System->Subsystem'.</s> This probably means `main-win.c` is not being compiled. Make sure you have `USE_WIN` defined (in 'Project->Properties->C/C++->Preprocessor').
 
-If you're preparing a release build, take care: /MD switch stands for dynamic linking, meaning a correct version of MSVC dll should be redistributed with the binary. /MT switch links everything statically which would bloat the filesize. Choose wisely.
+If you're preparing a release build, take care: /MD switch stands for dynamic linking, meaning a correct version of MSVC dll should be redistributed with the binary. /MT switch links everything statically which would bloat the filesize. Traditionally, mangclient/server builds do not require MSVC redist, so for Release builds, use /MT. For SDL builds, use /MD, see below.
 
 ## SDL
 
