@@ -12,3 +12,13 @@ Now, edit Project Configurations "Debug-SDL" and "Release-SDL": replace `C:\SDL-
 
 That should do it! If you're having problems, or trying to re-create this process, keep in mind:
 `/MD /U"USE_WIN" /D"USE_SDL" SDL.lib SDLmain.lib`.
+
+## SDL2
+
+First, you have to download and extract [VC-devel version of SDL2](http://libsdl.org/release/SDL2-devel-2.0.9-VC.zip). 
+
+Now, edit Project Configurations "Debug-SDL2" and "Release-SDL2": replace `C:\SDL2-2.0.9` with the path you have extracted SDL2 into. ('Project->Properties->C/C++->Additional Include Directories' and 'Project->Properties->Linker->Additional Library Directories').
+
+That should do it! If you're having problems, or trying to re-create this process, keep in mind:
+`/MD /U"USE_WIN" /D"USE_SDL2" SDL2.lib SDL2main.lib`.
+
