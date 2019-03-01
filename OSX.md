@@ -49,9 +49,44 @@ For SDL client, you need to install SDL library:
 ```
 cd build
 curl -O https://www.libsdl.org/release/SDL-1.2.15.tar.gz
+curl -o QuartzVideo.patch http://hg.libsdl.org/SDL/raw-rev/e9466ead70e5
 tar xzf SDL-1.2.15.tar.gz
 cd SDL-1.2.15
+patch -p1 < ../QuartzVideo.patch
 ./configure --disable-video-x11
 make
 sudo make install
 ```
+
+On homebrew, it's simply `brew install sdl`
+
+### SDL2
+
+If you're compiling `master-sdl2` branch, you'll need SDL2.
+
+```
+cd build
+curl -O https://www.libsdl.org/release/SDL2-2.0.9.tar.gz
+tar xzf SDL2-2.0.9.tar.gz
+cd SDL2-2.0.9
+CC=build-scripts/gcc-fat.sh ./configure ; make
+sudo make install
+```
+
+Homebrew: `brew install sdl2`
+
+#### SDL2_ttf
+
+For truetype support, install SDL2_ttf library.
+
+```
+cd build
+curl -O https://www.libsdl.org/tmp/SDL_ttf/release/SDL2_ttf-2.0.15.tar.gz
+tar xzf SDL2_ttf-2.0.15.tar.gz
+cd SDL2_ttf-2.0.15
+./configure
+make
+sudo make install
+```
+
+Homebrew: `brew install sdl2_ttf`
