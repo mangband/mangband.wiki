@@ -36,6 +36,63 @@ copy src into dst        | strcpy, strncpy, strlcpy | my_strcpy
 concat src into dst      | strcat, strncat, strlcat | my_strcat
 free string              | free                     | string_free
 
+### Primitive types
+
+#### Integers
+
+Do NOT use platform-dependent C types, like `int`, `long`, `long int`, etc. You are allowed to use `int` for creating iterator variables, when it will likely won't matter, e.g.
+
+```
+int i;
+for (i = 0; i < MAX_HOUSES; i++)
+```
+
+but in all other cases, please stick to (M)Angband types:
+
+name | sign      | bits    |
+-----|-----------|---------|
+byte | unsigned  | 8 bits  |
+char | signed..? | 8 bits  |
+u16b | unsigned  | 16 bits |
+s16b | signed    | 16 bits |
+u32b | unsigned  | 32 bits |
+s32b | signed    | 32 bits |
+
+Note, that we also have `syte` (a signed byte) type, which should be used instead of `char`, in practice that is not ever used, so you can ignore it.
+
+(M)Angband codebase also has `huge` and `micro` types, which are defined as "largest possible integer on your platform". Those should NOT be used, unless absolutely necessary. Do NOT try to transmit those over network.
+
+#### Strings
+
+When creating strings, `cptr` type should be used. This resolves to `const char*`.
+
+#### Boolean
+
+When you need a boolean value, use `bool`. It's probably a `char` or an `int`, beneath the surface, but it denotes your intent. Note, that we have `TRUE` and `FALSE` defined, use those instead of `0` and `1`.
+
+#### Return values
+
+It's OK to return `int` from functions that need to report an error. However, please consider the alternatives:
+`errr` is (probably) the same as `int`, but signifies your intent much better, it assumes `0` means "no error".
+`bool`, on the other hand, means `TRUE` for success, and `FALSE` on error. Had you used plain `int`, ambiguity around `0` would be created, is it an error or no-error condition?
+
+#### Bitflags
+
+When creating bitflag variables, use `u32b`. This gives you 32 bits to play with. If you need more, create *ANOTHER* variable, e.g. 
+```
+struct some_type {
+    u32b flags1;
+    u32b flags2;
+}
+```
+
+All actual flags MUST be defined with appropriate names, e.g.
+```
+#define XXXF1_SOME_FLAG  0x00000001 /* "1" here means "flags1" */
+#define XXXF1_OTHER_FLAG 0x00000002
+#define XXXF2_YET_ANOTHER 0x00000001 /* "2" here means "flags2" */
+```
+
 ### Buffer sizes
 
 We display up to 80 characters on generic terminal. That means: indexes 0-79 may contain data and index 80 is used for string terminator. Meaning the buffers have to declared with size 81 (!). When passing length argument to string functions, pass the *buffer size* length, not maximum string length.
@@ -144,14 +201,11 @@ birth.c       |         | birth.c  | c-birth.c
 birth.c       | birth.c |          | c-birth.c
 birth.c       | birth.c | mbirth.c | c-birth.c
 
-## Common datatypes
-
-char ch PACKET TYPE, dir, item 
-We depend on char being signed
-
-byte unsigned char 
-
 ## Network
+
+`cq_printf` and `cq_scanf` functions accept the following format specifiers:
+
+Integers:
 
 type | bits | sign | fmt
 -----|------|------|-----
@@ -161,3 +215,14 @@ s16b | 16   | yes  | %d
 u16b | 16   | no   | %ud
 s32b | 32   | yes  | %l
 u32b | 32   | no   | %ul 
+
+Strings:
+
+fmt | max length      | comment
+----|-----------------|----------------
+%s  | MAX_CHARS-1     | null-terminated
+%S  | MSG_LEN-1       | null-terminated
+%n  | MAX_CHARS-1     | pascal-style with byte prefix
+%N  | MSG_LEN-1       | pascal-style with u16b prefix
+
+We do not have floats and we do not ever transmit floats over network.
