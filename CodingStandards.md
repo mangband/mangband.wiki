@@ -226,3 +226,13 @@ fmt | max length      | comment
 %N  | MSG_LEN-1       | pascal-style with u16b prefix
 
 We do not have floats and we do not ever transmit floats over network.
+
+## Micro-optimizations
+
+Our ancestors were a bit too obsessive about micro-optimizing the code. In particular, function calls were considered evil (it adds a lot of asm overhead!), with lots of code duplication, and `#define FOO(B)` were used a lot instead of proper functions.
+
+It might be tempting to follow suite, but in the current year, with processors faster by several orders of magnitude, code readability should come first.
+
+We're not looking to rewrite everything, just for the sake of it, but when writing new code **DO NOT BE AFRAID** to introduce new functions!
+
+Also, do not use `inline` keyword, ever.
