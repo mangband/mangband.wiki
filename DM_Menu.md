@@ -41,7 +41,10 @@ This should be familiar to seasoned DMs.
 
 Note, that this can be very dangerous, and sometimes inconvenient, so there are other hooks to aid you.
 
-The other hooks work with the "look" command. Press 'l' to start looking and then 'p' to enter grid mode. You should now have a usable cursor, which you can move around freely.
+The 'a' hook overrides ALTER command. On most clients, altering is bound to Ctrl+Dir, so it should be easy to use.
+You can use it to build stuff *around* you.
+
+The rest of the hooks work with the "look" command. Press 'l' to start looking and then 'p' to enter grid mode. You should now have a usable cursor, which you can move around freely.
 
 Looking-and-building command reference:
 
