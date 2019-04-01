@@ -2,6 +2,92 @@
 
 This document outlines changes between versions.  Changes listed here are those that are visible to players or server admins, and we tend not to include things such as code tidying or internal protocol changes, etc.
 
+### MAngband Version 1.5.0 (1st Apr 2019)
+
+This version breaks savefile, editfile and protocol compatibility.
+
+- Bullet time and revamped running:
+  - Time will slow down when player is injured.
+  - Time will speed-up for Resting and Running players.
+- Ability to disable MAngband-specific class/race bonuses.
+- PvP arenas. Fight other players without dying.
+- House building: players can now expand their houses.
+- Custom dungeon size: resize the window to get larger/smaller view area.
+- Graphic tiles and sound now work.
+- ALL Angband extra windows now work:
+  - Spell list
+  - Monster list
+  - Monster recall
+  - Minimap
+- ALL Angband options from the options menu (=) now work.
+- ALL Angband knowledge screens (character history, monster list,
+  known objects) now work.
+- Improved looking/targeting command with optional Monster Recall.
+- Spells no longer require "pre-targeting", work the same as firing/throwing.
+- Stealing command 'J' is back from 0.7.2 MAngband!
+- Real-time monster detect. (With "pause_after_detect" option to restore old behavior).
+- Detect Monsters and Satisfy Hunger spells can now be projected onto other players.
+- Stealth skill is no longer pointless and will actually help.
+- Breath damage caps are now matching Angband 3.0.6.
+- "Examine/Inspect" command now gives info about item activation chances.
+- Players no longer occupy shop doors, allowing more players to enter.
+- Guard inscriptions from Angband: prevent any action using "^".
+- Selling from floor: players can now sell items without owning a house.
+  - Inscribe any item with `!* for sale <price>` and drop it on the floor.
+- Turn-off auto-retaliator with "!O" or "^O" inscriptions (tomenet-like).
+- Social commands, which add roleplaying messages to game log.
+- Players can now occupy more than one chat channel at a time.
+- New MUD-like "&say" and "&yell" chat channels for roleplaying.
+- New knowledge screen that lists all player-owned houses.
+- Players can now kill Sauron and Morgoth as a party.
+- It is now possible to look at another player and get some useful info.
+- Tiny experience bonus is now awarded for finding hidden doors. 
+- SDL client "terminals" are now draggable.
+- Macro browser: lists and allows you to edit available macros.
+- Dungeon view will now update even when interface partially covers it up.
+- Clients will now collapse repeated messages (like in V).
+- In-game help is now accessible during Character Creation.
+- Birth options are now accessible during Character Creation.
+- "Interactive Help" finally allows hyperlinks, thus V help files are back.
+- 100+ bugs of varying severity were fixed.
+
+Server admin changes:
+
+- Fine-tune PvP settings and PvP-safe zones from config file.
+- *ALL* MAngband-specific race/class changes are now editable from the the edit files.
+- Force client-side options to specific values.
+- New Dungeon Master menu, WARNING: as buggy as the old one.
+- MAngband server now respects SIGTERM (`pkill mangband`).
+- Minor adjustments to `lib/` layout, deaths dumps are now placed into `bone/` dir.
+- It is now possible to connect to Console via primary port.
+- You can reload mangband.cfg via "reload" Console command.
+- You can now limit powerleveling/rushing from the config.
+- There is now a "help" Console command, that lists other commands
+  and provides additional info.
+- New "#audit" chat channel will log all player-to-player item
+  transactions. This is a new take on 0.7.2+/Crimson audit.
+- You can now limit the number of houses a player can own.
+- Shop owners and shop/race love/hate relations are all editable
+  from the edit files.
+
+Developer changes:
+
+- Port Z-Term from V312, adds potential mouse support.
+- New netcode, drops XPilot behind.
+- Automake+Autoconf build system.
+- You can now define new commands server-side, without breaking client.
+- Similarly, you can now define indicators server-side.
+- We now have working VS2008 and VS2010 project files.
+- New window server installer (dist/*.iss).
+- New OSX dist. system, uses SDL client.
+- Unified config-file reading/writing for ALL the term ports.
+- All energy hacks are removed, running is now very V-like, it doesn't
+  give x2 energy to players and simply executes 1 step at normal speed.
+- Any spell can now be made into a Projected spell.
+- Energy resolution is now 100 times more precise, to allow for time-bubbles.
+- Each and every Angband feature (up to 312) is implemented, including ones
+  which were never Keldon'ized during the 0.1-0.7 period.
+
 ### MAngband Version 1.4.0 (1st Dec 2018)
 
 * If you sell an artifact to the shop, you will never find it again.
