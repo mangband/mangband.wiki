@@ -44,6 +44,7 @@ This version breaks savefile, editfile and protocol compatibility.
 - Tiny experience bonus is now awarded for finding hidden doors. 
 - SDL client "terminals" are now draggable.
 - Macro browser: lists and allows you to edit available macros.
+- Items can now be selected by names (tomenet-like).
 - Dungeon view will now update even when interface partially covers it up.
 - Clients will now collapse repeated messages (like in V).
 - In-game help is now accessible during Character Creation.
