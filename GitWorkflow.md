@@ -12,11 +12,11 @@ Even if you're applying a one-liner directly to `develop` (see below), you'd ide
 
 # Branch layout
 
-`develop` is for latest hodgepodge mess of everything (similary to `trunk` we had in svn).
+`develop` represents the next version scheduled for a release. It should be stable.
 
 `master` represents the latest released version. It should only be touched during release cycle.
 
-`version-1_1_X` is for latest stable version. As soon as we tag/release this version, no further commits are allowed on this branch, and we fork a new one, changing it's version accordingly. Version bumping (in the sources) should happen closer to the release, not early on.
+`version-1_1_X` are created during release cycle. As soon as we tag/release this version, no further commits are allowed on this branch, and we fork a new one, changing its version accordingly. Version bumping (in the sources) should happen closer to the release, not early on.
 
 # Branching and Merging
 
