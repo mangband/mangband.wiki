@@ -13,11 +13,12 @@ Doing a release **and** fixing bugs at the same time is never good.
 - [ ] Close the "Backports" ticket.
 - [ ] Create new ticket, i.e. "Releasing version 1.1.3".
 - [ ] TEST builds on all platforms.
+- [ ] Branch from `develop` to `version-1_1_X`.
 - [ ] Bump version in the sources (ref the ticket).
 - [ ] Generate the releases.
 - [ ] TEST them! (Not just on your dev. machine, send them around).
+- [ ] Merge `version-1_1_X` into master.
 - [ ] Tag the release.
-- [ ] Branch into next version (i.e. "version-1_1_3" into "version-1_1_4").
 - [ ] Finally, create the new release on github and mangband.org.
 - [ ] Write news, drink wine.
 - [ ] Open new "Backports" ticket for next version.
