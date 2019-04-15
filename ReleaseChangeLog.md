@@ -2,6 +2,25 @@
 
 This document outlines changes between versions.  Changes listed here are those that are visible to players or server admins, and we tend not to include things such as code tidying or internal protocol changes, etc.
 
+### MAngband Version 1.5.1 (15th Apr 2019)
+
+This is a bugfix release.
+
+- Windows Server can now report to meta. (#1229)
+- Servers now accept wider range of client versions. (#1230)
+- Windows client: font selection dialog would not change font. (#1216)
+- Windows client: font-lock bug finally fixed. (#1234)
+- NCurses client: macros should work again. (#1233)
+- NCurses client: looking/targeting cursor fixed. (#1235)
+- X11 client: simplified terms initialization. (#1237)
+- SDL client: fix meta+arrows on Mac. (#1231)
+- All clients: Macro trigger templates ported from V. (#1231)
+  - (Those display "ctrl+up" instead of "^_C_100\r")
+- Fixed few display bugs with overlapping terrain tiles. (#1236)
+- Fixed potential crash with indicators cutting. (#1238)
+- Fixed incorrect kludge/time bubble indicator in graphics mode. (#1239)
+- Finalize DM/ghost limitations. (#596)
+
 ### MAngband Version 1.5.0 (1st Apr 2019)
 
 This version breaks savefile, editfile and protocol compatibility.
