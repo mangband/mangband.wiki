@@ -4,7 +4,7 @@ This document outlines changes between versions.  Changes listed here are those 
 
 ### MAngband Version 1.5.1 (15th Apr 2019)
 
-This is a bugfix release.
+_Bug fix release_
 
 - Windows Server can now report to meta. (#1229)
 - Servers now accept wider range of client versions. (#1230)
