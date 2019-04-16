@@ -15,6 +15,7 @@ Doing a release **and** fixing bugs at the same time is never good.
 - [ ] TEST builds on all platforms.
 - [ ] Branch from `develop` to `version-1_1_X`.
 - [ ] Bump version in the sources (ref the ticket).
+- [ ] Undefine DEBUG.
 - [ ] Generate the releases.
 - [ ] TEST them! (Not just on your dev. machine, send them around).
 - [ ] Merge `version-1_1_X` into master.
