@@ -15,7 +15,7 @@ That should do it! If you're having problems, or trying to re-create this proces
 
 ### SDL_ttf
 
-Download [VC-devel version of SDL_ttf](https://www.libsdl.org/projects/SDL_ttf/release/SDL_ttf-devel-2.0.11-VC.zip). Extract it into the same directory you have extracted SDL2 into, e.g. `C:\SDL-1.2.15`, merging the folders. In the end, `SDL.h` and `SDL_ttf.` should be in the `include` folder, and the various `.lib` and `.dll` files in the appropriate `lib` directories. Don't forget to also copy x86 dlls into the project folder.
+Download [VC-devel version of SDL_ttf](https://www.libsdl.org/projects/SDL_ttf/release/SDL_ttf-devel-2.0.11-VC.zip). Extract it into the same directory you have extracted SDL2 into, e.g. `C:\SDL-1.2.15`, merging the folders. In the end, `SDL.h` and `SDL_ttf.h` should be in the `include` folder, and the various `.lib` and `.dll` files in the appropriate `lib` directories. Don't forget to also copy x86 dlls into the project folder.
 
 Edit Project Configurations "Debug-SDLttf" and "Release-SDLttf" as above.
 
@@ -34,7 +34,7 @@ That should do it! If you're having problems, or trying to re-create this proces
 
 ### SDL2_ttf
 
-Download [VC-devel version of SDL2_ttf](https://www.libsdl.org/projects/SDL_ttf/release/SDL2_ttf-devel-2.0.15-VC.zip). Extract it into the same directory you have extracted SDL2 into, e.g. `C:\SDL2-2.0.9`, merging the folders. In the end, `SDL.h` and `SDL_ttf.` should be in the `include` folder, and the various `.lib` and `.dll` files in the appropriate `lib` directories. Don't forget to also copy x86 dlls into the project folder.
+Download [VC-devel version of SDL2_ttf](https://www.libsdl.org/projects/SDL_ttf/release/SDL2_ttf-devel-2.0.15-VC.zip). Extract it into the same directory you have extracted SDL2 into, e.g. `C:\SDL2-2.0.9`, merging the folders. In the end, `SDL.h` and `SDL_ttf.h` should be in the `include` folder, and the various `.lib` and `.dll` files in the appropriate `lib` directories. Don't forget to also copy x86 dlls into the project folder.
 
 Edit Project Configurations "Debug-SDL2ttf" and "Release-SDL2ttf" as above.
 
