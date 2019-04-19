@@ -13,6 +13,16 @@ Now, edit Project Configurations "Debug-SDL" and "Release-SDL": replace `C:\SDL-
 That should do it! If you're having problems, or trying to re-create this process, keep in mind:
 `/MD /U"USE_WIN" /D"USE_SDL" SDL.lib SDLmain.lib`.
 
+### SDL_ttf
+
+Download [VC-devel version of SDL_ttf](https://www.libsdl.org/projects/SDL_ttf/release/SDL_ttf-devel-2.0.11-VC.zip). Extract it into the same directory you have extracted SDL2 into, e.g. `C:\SDL-1.2.15`, merging the folders. In the end, `SDL.h` and `SDL_ttf.` should be in the `include` folder, and the various `.lib` and `.dll` files in the appropriate `lib` directories. Don't forget to also copy x86 dlls into the project folder.
+
+Edit Project Configurations "Debug-SDLttf" and "Release-SDLttf" as above.
+
+Hint: `/MD /U"USE_WIN" /D"USE_SDL" /D"USE_SDL_TTF" SDL.lib SDLmain.lib SDL_ttf.lib`.
+
+"Release-SDLttf" is currently the best possible version of the SDL client.
+
 ## SDL2
 
 If you're trying to build `master-sdl2`, you have to download and extract [VC-devel version of SDL2](http://libsdl.org/release/SDL2-devel-2.0.9-VC.zip).
@@ -22,3 +32,12 @@ Now, edit Project Configurations "Debug-SDL2" and "Release-SDL2": replace `C:\SD
 That should do it! If you're having problems, or trying to re-create this process, keep in mind:
 `/MD /U"USE_WIN" /D"USE_SDL2" SDL2.lib SDL2main.lib`.
 
+### SDL2_ttf
+
+Download [VC-devel version of SDL2_ttf](https://www.libsdl.org/projects/SDL_ttf/release/SDL2_ttf-devel-2.0.15-VC.zip). Extract it into the same directory you have extracted SDL2 into, e.g. `C:\SDL2-2.0.9`, merging the folders. In the end, `SDL.h` and `SDL_ttf.` should be in the `include` folder, and the various `.lib` and `.dll` files in the appropriate `lib` directories. Don't forget to also copy x86 dlls into the project folder.
+
+Edit Project Configurations "Debug-SDL2ttf" and "Release-SDL2ttf" as above.
+
+Hint: `/MD /U"USE_WIN" /D"USE_SDL2" /D"USE_SDL2_TTF" SDL2.lib SDL2main.lib SDL2_ttf.lib`
+
+"Release-SDL2ttf" is currently the best possible version of the SDL2 client.
