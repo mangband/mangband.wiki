@@ -36,3 +36,26 @@ For the full list of commands use `help`. To get more information about a specif
 - `shutdown [MINUTES]` - shutdown the server. If MINUTES is provided, the server will wait for a bit, giving players a chance to properly disconnect and/or recall to town.
 - `who` - returns a list of active players.
 - `whois Player` - returns interesting information about specified Player.
+
+### Dungeon allocation test
+
+MAngband server can perform an "allocation test", to provide statistics on item/monster/vault rarities. Note, that this feature is currently very crude.
+
+Never run this on production or live servers!
+
+1. Compile the server in the DEBUG mode.
+2. Redirect stdout to file (`mangband.exe > log.txt`) as you run the server.
+3. Connect via admin console.
+4. Execute the "dngtest" command.
+
+The server will then generate each dungeon level N times, and report everything to the '#cheat' channel, and ALSO to the game log, which we already write to a log file.
+
+Now you have a file, `log.txt`, with many entries like those:
+```
+121219 005559 +o An Amulet of Wisdom (+2)
+121219 005559 +v Mini-vault
+121219 005559 +m Giant centipede
+```
+**You will have to post-process** this file, to collect meaningful stats. `+o` stands for object, `+a` for artifact, `+m` for monster, and `+v` for vault. A simple script could strip this and calculate the number of occurrences for each item, and a percent out of total items.
+
+Note, that "dngtest" takes 2 optional arguments, number of iterations, and dungeon level. "dngtest 2" will generate *every* dungeon level 2 times. "dngtest 2 4" will generate only dungeon level 4 (200 ft), 2 times.
