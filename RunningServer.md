@@ -30,14 +30,12 @@ Pick one most suitable for your environment and **edit it**.
 
 ## Killing
 
-Currently, the only way to stop the server gracefully is to send it 5 SIGINT signals.
+Server will shutdown gracefully upon receiving a SIGKILL signal.
 
 ```
-kill -2 $PID
-kill -2 $PID
-kill -2 $PID
-kill -2 $PID
-kill -2 $PID
+kill $PID
+# or
+pkill mangband
 ```
 
-Alternatively you can issue "shutdown" command over console interface.
+Alternatively, you can issue "shutdown" command over console interface.
