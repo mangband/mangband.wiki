@@ -16,7 +16,7 @@ It will show a list of available "pages" with self-explanatory interfaces.
 
 ### Player/DM flags
 
-There is a set of various "DM flags" you can apply to your (or any other) character.
+There is a set of various "[[DM_Flags]]" you can apply to your (or any other) character.
 
 *Currently, those flags are not saved into savefiles, so they reset each time after reconnect. But this might change in the future, so you should be extra-careful with assigning DM powers to random players.*
 
