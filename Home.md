@@ -6,9 +6,9 @@ Join us on [Discord](https://discord.gg/U5B65Rh)
 
 ## Quick-links
 
-[Blocker Bugs](https://github.com/mangband/mangband/milestones/Version%201.2.0%20alpha)
-
 [Easy Bugs](https://github.com/mangband/mangband/issues?labels=easy&state=open)
+
+[Questions](https://github.com/mangband/mangband/issues?labels=question&state=open) *Issues that need some comments!*
 
 [OSX Bugs](https://github.com/mangband/mangband/issues?labels=osx&state=open) **MAC DEVELOPER WANTED!**
 
