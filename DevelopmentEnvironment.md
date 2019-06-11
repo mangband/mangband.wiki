@@ -23,7 +23,7 @@ Alternatively, you can try to build with [[XCode]].
 ## Supported client frontends
 
 | OS      | WinApi | ncurses | X11 | SDL1.2 | SDL2 | Carbon |
-|---------|:------:|:-------:|:---:|:------:|:-----|:------:|
+|---------|:------:|:-------:|:---:|:------:|:----:|:------:|
 | Windows |   X    |         |     |   X    |  X   |        |
 | OSX     |        |    ?    |  X  |   X    |  X   |    X   |
 | Linux   |        |    X    |  X  |   X    |  X   |        |
