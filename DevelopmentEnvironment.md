@@ -8,11 +8,11 @@ make
 
 ## Linux/FreeBSD
 
-Depends on regular C build chain and `autotools`. If you have them, you're good.  Optional dependencies are `ncurses` for GCU client, `X11 headers` for X11 client and `SDL1.2` for SDL client. All of those *do* exist in your package repositories.
+Depends on regular C build chain and `autotools`. If you have them, you're good.  Optional dependencies are `ncurses` for GCU client, `X11 headers` for X11 client, `SDL1.2` for SDL client. and `SDL` for SDL2 client. All of those *do* exist in your package repositories.
 
 ## Windows
 
-We support [[MSYS2]] out of the box. If you're a masochist, try [[MinGW]], but this method is deprecated. You can also try your luck with [[VisualStudio]].
+Your best bet, right now, is compiling with [[VisualStudio]]. We also support [[MSYS2]] out of the box. If you're a masochist, try [[MinGW]], but this method is deprecated.
 
 ## OSX
 
@@ -22,11 +22,11 @@ Alternatively, you can try to build with [[XCode]].
 
 ## Supported client frontends
 
-| OS      | WinApi | ncurses | X11 | SDL1.2 | Carbon |
-|---------|:------:|:-------:|:---:|:------:|:------:|
-| Windows |   X    |         |     |   X    |        |
-| OSX     |        |    ?    |  X  |   X    |    X   |
-| Linux   |        |    X    |  X  |   X    |        |
-| FreeBSD |        |    X    |  X  |   X    |        |
+| OS      | WinApi | ncurses | X11 | SDL1.2 | SDL2 | Carbon |
+|---------|:------:|:-------:|:---:|:------:|:-----|:------:|
+| Windows |   X    |         |     |   X    |  X   |        |
+| OSX     |        |    ?    |  X  |   X    |  X   |    X   |
+| Linux   |        |    X    |  X  |   X    |  X   |        |
+| FreeBSD |        |    X    |  X  |   X    |  X   |        |
 
 `./configure --help` lists available options. Then, you can enable/disable specific clients, with, say `./configure --without-sdl --with-x11`.
