@@ -1,10 +1,12 @@
 ## Windows
 
-You have to compile both Win32 and SDL clients. You're allowed to use different compilers to do so.
+You have to compile both Win32 and SDL clients. You're allowed to use different compilers to do so. The SDL clients shall be compiled with SDL_ttf addon library, we now rely on this to read Windows fonts.
 
 Download and install [Inno installer][INNO].
 
-You need to put `SDL.dll` into the top dir, get Runtime Library [here][sdl].
+You need to put `SDL.dll`, `SDL_ttf.dll`, `zlib1.dll` and `libfreetype-6.dll` into the top dir. (Get the Runtime Libraries from [here][sdl] and [here][sdl_ttf]).
+
+For SDL2, same applies for `SDL2.dll` and `SDL2_ttf.dll`. (Runtime Libraries could be obtained from [here][sdl2] and [here][sdl2_ttf]).
 
 Don't forget to bump the versions in the `.iss` files.
 
@@ -24,10 +26,13 @@ Make sure Mangclient.INI is clean (doesn't include your local changes)! `git che
 
  [INNO]: http://www.jrsoftware.org/isinfo.php
  [sdl]: http://libsdl.org/download-1.2.php
+ [sdl_ttf]: https://www.libsdl.org/projects/SDL_ttf/release-1.2.html
+ [sdl2]: http://libsdl.org/download-2.0.php
+ [sdl2_ttf]: https://www.libsdl.org/projects/SDL_ttf/
 
 ## OSX
 
-Our current OSX situation is very sad. It's up to you to select which version you should ship, depending on which builds/works the best. Your choices are Carbon, SDL, X11.
+Our current OSX situation is very sad. <s>It's up to you to select which version you should ship, depending on which builds/works the best. Your choices are Carbon, SDL, X11.</s> <i>From 1.5.0 onward, we ship SDL client on OSX. This is what builds/works, and even has special patches to make things less miserable. We shall eventually switch to SDL2.</i>
 
 Client should be packaged as App Bundle (.app) and then onto the .dmg. Server just lives as a directory on the .dmg.
 
