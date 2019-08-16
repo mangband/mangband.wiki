@@ -3,8 +3,7 @@
 - [[DevelopmentEnvironment]]
 - <s>[[MinGW]]</s> [[MSYS2]]
 - [[VisualStudio]]
-- [[OSX]]
-- [[XCode]]
+- [[OSX]] [[XCode]]
 
 ###### Dungeon Master Guide
 - [[RunningServer]]
