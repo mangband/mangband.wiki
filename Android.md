@@ -18,7 +18,7 @@ curl -O https://www.libsdl.org/release/SDL2-${SDL_VERSION}.tar.gz
 tar -xzf SDL2-${SDL_VERSION}.tar.gz
 cp -r SDL2-${SDL_VERSION}/android-project/gradle .
 mv SDL2-${SDL_VERSION} mangclient/jni/SDL2
-ln -s ../../lib mangclient/src/main/assets/lib
+ln -s ../../../../../../lib mangclient/src/main/assets/lib
 ```
 
 ## Prepare gradle
