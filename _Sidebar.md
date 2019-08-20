@@ -4,6 +4,7 @@
 - <s>[[MinGW]]</s> [[MSYS2]]
 - [[VisualStudio]]
 - [[OSX]] [[XCode]]
+- [[Android]]
 
 ###### Dungeon Master Guide
 - [[RunningServer]]
