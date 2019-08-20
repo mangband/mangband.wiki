@@ -4,7 +4,7 @@ Download latest [SDL2](http://libsdl.org/release/download-2.0.php) sources. Extr
 
 Copy or symlink `SDL2-2.0.10` directory into `build/asgradle/mangclient/jni/SDL2`.
 
-Copy or symlink mangband `lib` directory into mangband `build/asgradle/mangclient/src/assets`.
+Copy or symlink mangband `lib` directory into mangband `build/asgradle/mangclient/src/assets/lib`.
 
 *Optional* Copy `SDL2-2.0.10/android-project/gradle` into mangband `build/asgradle/gradle`. If you skip this step Android Studio will download the latest version of graddle wrapper for you.
 
@@ -18,7 +18,7 @@ curl -O https://www.libsdl.org/release/SDL2-${SDL_VERSION}.tar.gz
 tar -xzf SDL2-${SDL_VERSION}.tar.gz
 cp -r SDL2-${SDL_VERSION}/android-project/gradle .
 mv SDL2-${SDL_VERSION} mangclient/jni/SDL2
-ln -s mangclient/src/main/assets/lib ../../lib
+ln -s ../../lib mangclient/src/main/assets/lib
 ```
 
 ## Prepare gradle
