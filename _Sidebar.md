@@ -1,8 +1,7 @@
 ###### Hacking
 
 - [[DevelopmentEnvironment]]
-- <s>[[MinGW]]</s> [[MSYS2]]
-- [[VisualStudio]]
+- <s>[[MinGW]]</s> [[MSYS2]] [[VisualStudio]]
 - [[OSX]] [[XCode]]
 - [[Android]]
 
