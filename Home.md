@@ -18,6 +18,8 @@ Join us on [Discord](https://discord.gg/U5B65Rh)
 
 [Automatic OSX Builds](https://mangband.github.io/mangband-builds-osx)
 
+[Automatic Android Builds](https://mangband.github.io/mangband-builds-android)
+
 ## Integrations
 
 <a href="https://travis-ci.org/mangband/mangband" title="Travis-CI Build Status">
