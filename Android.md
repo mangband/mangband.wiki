@@ -25,8 +25,8 @@ tar -xzf SDL2-${SDL_VERSION}.tar.gz
 cp -r SDL2-${SDL_VERSION}/android-project/gradle .
 mv SDL2-${SDL_VERSION} mangclient/jni/SDL2
 
-curl -O https://www.libsdl.org/tmp/release/SDL2_ttf-${SDL_TTF_VERSION}.tar.gz
-#wget https://libsdl.org/tmp/release/SDL2_ttf/SDL2_ttf-${SDL_TTF_VERSION}.tar.gz
+curl -O https://www.libsdl.org/tmp/SDL_ttf/release/SDL2_ttf-${SDL_TTF_VERSION}.tar.gz
+#wget https://libsdl.org/tmp/SDL_ttf/release/SDL2_ttf-${SDL_TTF_VERSION}.tar.gz
 tar -xzf SDL2_ttf-${SDL_TTF_VERSION}.tar.gz
 mv SDL2_ttf-${SDL_VERSION} mangclient/jni/SDL2_ttf
 
