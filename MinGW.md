@@ -1,3 +1,14 @@
+# MinGW/Cygwin guide.
+
+If you're using mingw with cygwin, make sure that you have `wget`, `autoconf`, `automake` and `make` packages from the cygwin setup/installer. Also, please note, that at the moment 64-bit mingw WILL NOT WORK, and our build script expects to find something called `gcc`, so you might want to do something like:
+
+```
+cd /usr/bin
+ln -s i686-w64-mingw-gcc.exe gcc
+ln -s i686-w64-mingw-windres.exe windres
+ln -s i686-w64-mingw-ar.exe ar
+```
+
 # MinGW/MSYS guide.
 
 **This method is no longer supported. Please use [[MSYS2]] instead.**
