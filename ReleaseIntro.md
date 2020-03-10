@@ -11,14 +11,15 @@ Doing a release **and** fixing bugs at the same time is never good.
 ## The Cycle.
 
 - [ ] Close the "Backports" ticket.
-- [ ] Create new ticket, i.e. "Releasing version 1.1.3".
+- [ ] Create new ticket, i.e. "Releasing version X.Y.Z".
 - [ ] TEST builds on all platforms.
-- [ ] Branch from `develop` to `version-1_1_X`.
+- [ ] Branch from `develop` to `version-X_Y_Z`.
 - [ ] Bump version in the sources (ref the ticket).
 - [ ] Undefine DEBUG.
 - [ ] Generate the releases.
 - [ ] TEST them! (Not just on your dev. machine, send them around).
-- [ ] Merge `version-1_1_X` into master.
+- [ ] Commit hotfixes (still, into `version-X_Y_Z` branch).
+- [ ] Merge `version-X_Y_Z` into master.
 - [ ] Tag the release.
 - [ ] Finally, create the new release on github and mangband.org.
 - [ ] Write news, drink wine.
