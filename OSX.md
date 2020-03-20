@@ -60,6 +60,22 @@ sudo make install
 
 On homebrew, it's simply `brew install sdl`
 
+#### SDL_ttf
+
+For truetype support, install SDL_ttf library.
+
+```
+cd build
+curl -O https://www.libsdl.org/projects/SDL_ttf/release/SDL_ttf-2.0.11.tar.gz
+tar xzf SDL_ttf-2.0.11.tar.gz
+cd SDL_ttf-2.0.11
+./configure
+make
+sudo make install
+```
+
+Homebrew: `brew install sdl_ttf`
+
 ### SDL2
 
 If you're compiling `master-sdl2` branch, you'll need SDL2.
