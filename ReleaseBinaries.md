@@ -1,3 +1,7 @@
+## Datafiles
+
+For some unreasonable reason, each time we bump server version, we have to also bump `V:` in edit files.
+
 ## Windows
 
 You have to compile both Win32 and SDL clients. You're allowed to use different compilers to do so. The SDL clients shall be compiled with SDL_ttf addon library, we now rely on this to read Windows fonts.
@@ -36,13 +40,29 @@ Our current OSX situation is very sad. <s>It's up to you to select which version
 
 Client should be packaged as App Bundle (.app) and then onto the .dmg. Server just lives as a directory on the .dmg.
 
-Our CFBundleIdentifier is `org.mangband.mangclient` (lowercase). Don't forget to bump the version in Info.plist:
+Our CFBundleIdentifier is `org.mangband.mangclient` (lowercase). Don't forget to bump the version in `src/client/osx/Info.plist`:
 
 ```
   <key>CFBundleGetInfoString</key>
   <string>MAngclient 1.1.3</string>
   <key>CFBundleShortVersionString</key>
   <string>1.1.3</string>
+```
+
+## iOS
+
+Version bump `src/client/ios/Info.plist`:
+
+```
+    <key>CFBundleShortVersionString</key>
+    <string>1.5.3</string>
+```
+## Android
+
+Increment versionCode by 1 and update versionName in `build/asgradle/mangclient/build.gradle`:
+```
+        versionCode 1
+        versionName "1.5.3"
 ```
 
 ## Linux
@@ -52,6 +72,13 @@ To build linux binaries, an oldest possible distro should be found. Or just make
 We *do not* ship stand-alone binaries, only complete packages.
 
 Please **do not** submit those packages to the repositories, there are unresolved issues that has to be addressed.
+
+Version bumping happens in `configure.ac`:
+
+```
+AC_INIT(mangband, 1.5.2, team@mangband.org)
+AM_INIT_AUTOMAKE(mangband, 1.5.2)
+```
 
 ### Debian
 
