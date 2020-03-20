@@ -89,7 +89,7 @@ MacPorts: `port install libsdl_ttf`
 
 ### SDL2
 
-If you're compiling `master-sdl2` branch, you'll need SDL2.
+For SDL2 client, install SDL2 library:
 
 ```
 cd build
@@ -107,7 +107,6 @@ MacPorts: `port install libsdl2`
 #### SDL2_ttf
 
 For truetype support, install SDL2_ttf library.
-
 ```
 cd build
 curl -O https://www.libsdl.org/tmp/SDL_ttf/release/SDL2_ttf-2.0.15.tar.gz
