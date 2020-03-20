@@ -20,7 +20,7 @@ Doing a release **and** fixing bugs at the same time is never good.
 - [ ] TEST them! (Not just on your dev. machine, send them around).
 - [ ] Commit hotfixes (still, into `version-X_Y_Z` branch).
 - [ ] Merge `version-X_Y_Z` into master.
-- [ ] Tag the release.
+- [ ] Tag the release (`git tag -s v1.5.3 -m 'tag version 1.5.3'`).
 - [ ] Finally, create the new release on github and mangband.org.
 - [ ] Write news, drink wine.
 - [ ] Open new "Backports" ticket for next version.
