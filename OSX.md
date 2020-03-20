@@ -4,9 +4,12 @@ The general idea for OSX cli-based build is to make your system more GNU'ish, by
 
 Sadly, the availability and packaging of those tools differ from one OSX version to another and from one XCode version to another. Therefore it's very hard to provide a catch-all step-by-step guide, however it's possible to offer some guidelines.
 
-NOTE: It is also possible to go the community route and install all the needed software by traditional UNIX channels. I haven't tried it and am sticking with more popular, Apple-blessed approach. However, this is something you might try to do.
+NOTE: This document will provide complete build instructions alongside relevant [MacPorts] / [Homebrew] alternatives. Pick what you need.
 
 NOTE: I've also heard OSX 10.9 Maveriks contains some magic, which makes typing "gcc -v" download and install gcc automatically. I don't know if there's any truth to those rumors, but it's something worth trying.
+
+[MacPorts]: https://www.macports.org/
+[Homebrew]: https://brew.sh/
 
 ## Install XCode
 
@@ -25,6 +28,10 @@ libtool -v
 ```
 
 If you don't have them, you can install them using this handy script: https://gist.github.com/flambard-took/dd871f9248a665a3f677ff73986bc057
+
+MacPorts: `port install autoconf automake libtool`
+
+Homebrew: `brew install autoconf automake libtool`
 
 ### buildtools (gcc, ld, make)
 
@@ -58,7 +65,9 @@ make
 sudo make install
 ```
 
-On homebrew, it's simply `brew install sdl`
+Homebrew: `brew install sdl`
+
+MacPorts: `port install libsdl`
 
 #### SDL_ttf
 
@@ -76,6 +85,8 @@ sudo make install
 
 Homebrew: `brew install sdl_ttf`
 
+MacPorts: `port install libsdl_ttf`
+
 ### SDL2
 
 If you're compiling `master-sdl2` branch, you'll need SDL2.
@@ -90,6 +101,8 @@ sudo make install
 ```
 
 Homebrew: `brew install sdl2`
+
+MacPorts: `port install libsdl2`
 
 #### SDL2_ttf
 
@@ -106,3 +119,5 @@ sudo make install
 ```
 
 Homebrew: `brew install sdl2_ttf`
+
+MacPorts: `port install libsdl2_ttf`
