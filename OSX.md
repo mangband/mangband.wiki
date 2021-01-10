@@ -13,7 +13,7 @@ NOTE: I've also heard OSX 10.9 Maveriks contains some magic, which makes typing 
 
 ## Install XCode
 
-Whatever happens, you **do** need XCode. Apple tends to package some command-line tools, along with some headers directly with it, so getting the full IDE is a must. Don't worry it won't be necessary to startup XCode even once, just to install it.
+Whatever happens, you **do** need XCode. Apple tends to package some command-line tools, along with some headers directly with it, so getting the full IDE is a must. Don't worry, it won't be necessary to startup XCode even once, just to install it.
 
 ## Check what you have
 
@@ -120,3 +120,21 @@ sudo make install
 Homebrew: `brew install sdl2_ttf`
 
 MacPorts: `port install libsdl2_ttf`
+
+### freetype2
+
+This library is a prerequisite for SDL_ttf/SDL2_ttf. OSX/XCode used to ship this, but it appears to be missing on newer releases.
+
+```
+cd build
+curl -LO https://download.savannah.gnu.org/releases/freetype/freetype-2.10.4.tar.gz
+tar xfz freetype-2.10.4.tar.gz
+cd freetype-2.10.4
+./configure --prefix=/usr/local --enable-freetype-config
+make
+sudo make install
+```
+
+Homebrew: `brew install freetype`
+
+MacPorts: `port install freetype`
